@@ -8,3 +8,9 @@
 
 **--skipe-tests** : Não gerar arquivos de teste ao criar componentes via CLI
 
+
+***
+
+## Dependências/Bibliotecas
+**[Bootstrap](https://www.npmjs.com/package/bootstrap) e Jquery**: `npm i bootstrap jquery --save` 
+
