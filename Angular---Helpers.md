@@ -8,4 +8,3 @@
 
 **--skipe-tests** : Não gerar arquivos de teste ao criar componentes via CLI
 
-***
