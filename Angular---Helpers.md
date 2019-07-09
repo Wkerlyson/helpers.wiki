@@ -1,0 +1,11 @@
+## Helpers - Angular
+
+**Criação do projeto:**
+
+`ng new NOME_PROJETO --rounting --skipe-tests`
+
+**--rounting** : Criar o módulo de rotas base para o projeto
+
+**--skipe-tests** : Não gerar arquivos de teste ao criar componentes via CLI
+
+***
