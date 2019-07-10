@@ -9,13 +9,11 @@
 **--skipe-tests** : Not genarate files tests
 
 
-***
 
 ## Dependencies/Libraries
 **[Bootstrap](https://www.npmjs.com/package/bootstrap) e Jquery**: `npm i bootstrap jquery --save` 
 
 
-***
 Create modules: `ng g m PATH/MODULE_NAME --rounting`
 
 Create components: `ng g c PATH/NOME_COMPONENTE`
