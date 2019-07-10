@@ -14,3 +14,8 @@
 ## Dependências/Bibliotecas
 **[Bootstrap](https://www.npmjs.com/package/bootstrap) e Jquery**: `npm i bootstrap jquery --save` 
 
+
+***
+Criação de módulos: `ng g m CAMINHO/NOME_MODULO --rounting`
+
+Criação de componentes: `ng g c CAMINHO/NOME_COMPONENTE`
