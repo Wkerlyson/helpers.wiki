@@ -13,6 +13,7 @@
 ## Dependencies/Libraries
 **[Bootstrap](https://www.npmjs.com/package/bootstrap) e Jquery**: `npm i bootstrap jquery --save` 
 
+## Others
 
 Create modules: `ng g m PATH/MODULE_NAME --rounting`
 
