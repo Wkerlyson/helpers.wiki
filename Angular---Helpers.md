@@ -17,4 +17,6 @@
 
 Create modules: `ng g m PATH/MODULE_NAME --rounting`
 
-Create components: `ng g c PATH/NOME_COMPONENTE`
+Create components: `ng g c PATH/COMPONENTE_NAME`
+
+Create Service: `ng g s PATH/SERVICE_NAME`
