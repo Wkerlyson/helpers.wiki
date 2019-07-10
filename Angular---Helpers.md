@@ -1,21 +1,21 @@
 ## Helpers - Angular
 
-**Criação do projeto:**
+**Project criation:**
 
-`ng new NOME_PROJETO --rounting --skipe-tests`
+`ng new PROJECT_NAME --rounting --skipe-tests`
 
-**--rounting** : Criar o módulo de rotas base para o projeto
+**--rounting** : Create the base route module for the project
 
-**--skipe-tests** : Não gerar arquivos de teste ao criar componentes via CLI
+**--skipe-tests** : Not genarate files tests
 
 
 ***
 
-## Dependências/Bibliotecas
+## Dependencies/Libraries
 **[Bootstrap](https://www.npmjs.com/package/bootstrap) e Jquery**: `npm i bootstrap jquery --save` 
 
 
 ***
-Criação de módulos: `ng g m CAMINHO/NOME_MODULO --rounting`
+Create modules: `ng g m PATH/MODULE_NAME --rounting`
 
-Criação de componentes: `ng g c CAMINHO/NOME_COMPONENTE`
+Create components: `ng g c PATH/NOME_COMPONENTE`
